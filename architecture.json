@@ -1,0 +1,72 @@
+{
+  "book_id": "romantic-english-minimalist-past-future",
+  "title": "The Compass of a True North",
+  "tagline": "A man inherits a forgotten cottage and a cryptic summons, forcing him to choose between the weight of his father's past and the shape of his own future.",
+  "target_words": 73162,
+  "actual_words": 73162,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Inheritance and Legacy",
+    "The Search for Direction",
+    "The Weight of Silence",
+    "The Cartography of Memory"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Station at Half-Past Three",
+      "words": 6651
+    },
+    {
+      "ch": 2,
+      "title": "A Blank Page of a Morning",
+      "words": 6651
+    },
+    {
+      "ch": 3,
+      "title": "The Compass of a True North",
+      "words": 6651
+    },
+    {
+      "ch": 4,
+      "title": "An Invitation to Get Lost",
+      "words": 6651
+    },
+    {
+      "ch": 5,
+      "title": "The Throat of Crumbling Brick",
+      "words": 6651
+    },
+    {
+      "ch": 6,
+      "title": "A Constellation of Aftermath",
+      "words": 6651
+    },
+    {
+      "ch": 7,
+      "title": "The Compacted Silt of Decades",
+      "words": 6651
+    },
+    {
+      "ch": 8,
+      "title": "A Map of the Immediate Future",
+      "words": 6651
+    },
+    {
+      "ch": 9,
+      "title": "The Relentless Centre",
+      "words": 6651
+    },
+    {
+      "ch": 10,
+      "title": "A Clear, Cold Tea",
+      "words": 6651
+    },
+    {
+      "ch": 11,
+      "title": "A Stone Thought in a Green Mind",
+      "words": 6651
+    }
+  ]
+}
